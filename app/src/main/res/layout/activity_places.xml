@@ -49,15 +49,13 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:padding="16dp">
-            <TextView
-                android:id="@+id/txtPlacesPlaceholder"
+            <ImageView
+                android:id="@+id/imgSidiBouSaid"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Tourist places will appear here"
-                android:textSize="18sp"
-                android:textColor="#555555"
-                android:gravity="center"
-                android:padding="20dp" />
+                android:layout_height="180dp"
+                android:src="@drawable/sidi_bou_said"
+                android:scaleType="centerCrop"
+                android:contentDescription="Sidi Bou Said" />
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -75,6 +73,130 @@
                 android:padding="12dp" />
             <Button
                 android:id="@+id/btnDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Details"
+                android:layout_margin="12dp"
+                android:backgroundTint="#C62828"
+                android:textColor="#FFFFFF" />
+            <ImageView
+                android:id="@+id/imgElJem"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/eljem"
+                android:scaleType="centerCrop"
+                android:contentDescription="El Jem" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="El Jem Amphitheatre"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#C62828"
+                android:padding="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A magnificent Roman amphitheatre located in the city of El Jem."
+                android:textSize="16sp"
+                android:padding="12dp" />
+            <Button
+                android:id="@+id/btnDetailsElJem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Details"
+                android:layout_margin="12dp"
+                android:backgroundTint="#C62828"
+                android:textColor="#FFFFFF" />
+            <ImageView
+                android:id="@+id/imgDjerba"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/djerba"
+                android:scaleType="centerCrop"
+                android:contentDescription="Djerba" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Djerba Island"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#C62828"
+                android:padding="12dp" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Djerba is a beautiful island in southern Tunisia, famous for its beaches, traditional villages and rich culture."
+                android:textSize="16sp"
+                android:padding="12dp" />
+            <Button
+                android:id="@+id/btnDetailsDjerba"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Details"
+                android:layout_margin="12dp"
+                android:backgroundTint="#C62828"
+                android:textColor="#FFFFFF" />
+            <ImageView
+                android:id="@+id/imgKairouan"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/kairouan"
+                android:scaleType="centerCrop"
+                android:contentDescription="Kairouan" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kairouan"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#C62828"
+                android:padding="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kairouan is a historic city famous for the Great Mosque and its rich Islamic heritage."
+                android:textSize="16sp"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnDetailsKairouan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Details"
+                android:layout_margin="12dp"
+                android:backgroundTint="#C62828"
+                android:textColor="#FFFFFF" />
+            <ImageView
+                android:id="@+id/imgHammamet"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/hammamet"
+                android:scaleType="centerCrop"
+                android:contentDescription="Hammamet" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hammamet"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#C62828"
+                android:padding="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hammamet is a popular tourist city famous for its beautiful beaches and historic Medina."
+                android:textSize="16sp"
+                android:padding="12dp" />
+
+            <Button
+                android:id="@+id/btnDetailsHammamet"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="View Details"
