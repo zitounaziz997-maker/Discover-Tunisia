@@ -26,13 +26,33 @@
         app:layout_constraintTop_toBottomOf="@id/txtFavoritesTitle"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
+    <Spinner
+        android:id="@+id/spinnerFavoritePlace"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintTop_toBottomOf="@id/txtEmptyFavorites"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/btnRemoveFavorite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Remove from Favorites"
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/spinnerFavoritePlace"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
     <Button
         android:id="@+id/btnBackFavorites"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Back to Home"
         android:layout_marginTop="30dp"
-        app:layout_constraintTop_toBottomOf="@id/txtEmptyFavorites"
+        app:layout_constraintTop_toBottomOf="@id/btnRemoveFavorite"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 

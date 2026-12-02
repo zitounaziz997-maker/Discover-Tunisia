@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">Discover Tunisia</string>
+
+    <string-array name="governorates">
+        <item>All Governorates</item>
+        <item>Tunis</item>
+        <item>Mahdia</item>
+        <item>Medenine</item>
+        <item>Kairouan</item>
+        <item>Nabeul</item>
+    </string-array>
+    <string-array name="categories">
+        <item>All Categories</item>
+        <item>Historical</item>
+        <item>Natural</item>
+        <item>Cultural</item>
+        <item>Beach</item>
+    </string-array>
 </resources>

@@ -5,6 +5,8 @@ import android.widget.Button;
 import androidx.appcompat.app.AppCompatActivity;
 import android.widget.TextView;
 import android.widget.ImageView;
+import android.content.Intent;
+import android.net.Uri;
 public class PlaceDetailsActivity extends AppCompatActivity {
 
     @Override
@@ -73,6 +75,33 @@ public class PlaceDetailsActivity extends AppCompatActivity {
         btnBackPlaces.setOnClickListener(v -> {
             finish();
         });
+        Button btnViewMap = findViewById(R.id.btnViewMap);
+
+        btnViewMap.setOnClickListener(v -> {
+
+            String location;
+
+            if ("Djerba".equals(place)) {
+                location = "Djerba, Medenine, Tunisia";
+            } else if ("El Jem".equals(place)) {
+                location = "El Jem Amphitheatre, Mahdia, Tunisia";
+            } else if ("Kairouan".equals(place)) {
+                location = "Kairouan, Tunisia";
+            } else if ("Hammamet".equals(place)) {
+                location = "Hammamet, Nabeul, Tunisia";
+            } else {
+                location = "Sidi Bou Said, Tunis, Tunisia";
+            }
+
+            Uri mapUri = Uri.parse(
+                    "https://www.google.com/maps/search/?api=1&query="
+                            + Uri.encode(location)
+            );
+
+            Intent mapIntent = new Intent(Intent.ACTION_VIEW, mapUri);
+            startActivity(mapIntent);
+        });
     }
+
 }
 

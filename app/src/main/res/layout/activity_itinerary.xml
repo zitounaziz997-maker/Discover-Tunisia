@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Itinerary"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#C62828"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"/>
+
+    <EditText
+        android:id="@+id/edtItineraryName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter itinerary name"
+        android:inputType="text"/>
+
+    <Spinner
+        android:id="@+id/spinnerItineraryPlace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnAddPlace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Place"
+        android:layout_marginTop="15dp"/>
+    <Button
+        android:id="@+id/btnRemovePlace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Remove Selected Place"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/txtItineraryPlaces"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Selected Places:"
+        android:textSize="18sp"
+        android:layout_marginTop="25dp"/>
+
+    <Button
+        android:id="@+id/btnSaveItinerary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Itinerary"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

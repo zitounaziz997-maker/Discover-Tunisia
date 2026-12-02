@@ -19,6 +19,12 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
         Button btnExplore = findViewById(R.id.btnExplore);
         Button btnFavorites = findViewById(R.id.btnFavorites);
+        Button btnItinerary = findViewById(R.id.btnItinerary);
+
+        btnItinerary.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, ItineraryActivity.class);
+            startActivity(intent);
+        });
 
         btnFavorites.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, FavoritesActivity.class);
